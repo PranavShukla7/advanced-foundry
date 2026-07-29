@@ -1,6 +1,0 @@
-[submodule "foundry-erc20"]
-	path = foundry-erc20
-	url = https://github.com/PranavShukla7/foundry-erc20.git
-[submodule "foundry-upgrades"]
-	path = foundry-upgrades
-	url = https://github.com/PranavShukla7/foundry-upgrades.git
