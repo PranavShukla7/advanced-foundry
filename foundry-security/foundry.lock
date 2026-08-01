@@ -1,0 +1,8 @@
+{
+  "lib/forge-std": {
+    "branch": {
+      "name": "v1.4.0",
+      "rev": "a2edd39db95df7e9dd3f9ef9edc8c55fefddb6df"
+    }
+  }
+}
