@@ -1,0 +1,5 @@
+# Foundry build outputs
+cache/
+out/
+.env
+.env.*
